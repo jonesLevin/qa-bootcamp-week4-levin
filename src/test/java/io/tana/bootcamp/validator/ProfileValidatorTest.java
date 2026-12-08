@@ -36,7 +36,7 @@ class ProfileValidatorTest {
 
     @Test
     void returnsOnWhenNotificationsAreEnabled() {
-        assertEquals("on", ProfileValidator.noficationLabel(withNotifications));
+        assertEquals("on", ProfileValidator.notificationLabel(withNotifications));
     }
 
     @Test
@@ -44,16 +44,16 @@ class ProfileValidatorTest {
 
         assertAll(
             () -> assertEquals("not set",
-                    ProfileValidator.noficationLabel(withoutSettings)),
+                    ProfileValidator.notificationLabel(withoutSettings)),
 
             () -> assertEquals("not set",
-                    ProfileValidator.noficationLabel(withoutNotifications))
+                    ProfileValidator.notificationLabel(withoutNotifications))
         );
     }
 
     @Test
     void returnsOffWhenNotificationsAreDisabled() {
-        assertEquals("off", ProfileValidator.noficationLabel(notificationsOff));
+        assertEquals("off", ProfileValidator.notificationLabel(notificationsOff));
     }
 }
 

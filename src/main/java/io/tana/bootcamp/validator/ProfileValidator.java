@@ -20,7 +20,7 @@ public class ProfileValidator {
         return user.getSettings().getNotifications();
     }
 
-    public static String noficationLabel(User user) {
+    public static String notificationLabel(User user) {
         if (user.getSettings() == null || user.getSettings().getNotifications() == null ) {
             return "not set";
         }
